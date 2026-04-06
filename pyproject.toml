@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miniai"
+dynamic = ["version"]
+description = "miniai"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Mrityunjay", email = "mrityuleo@gmail.com"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/mrkumarred/miniai"
+Documentation = "https://mrkumarred.github.io/miniai/"
+
+[project.entry-points.nbdev]
+miniai = "miniai._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "miniai.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["miniai"]
+
+[tool.nbdev]

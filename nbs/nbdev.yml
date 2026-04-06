@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "miniai"
+  site-url: "https://mrkumarred.github.io/miniai"
+  description: "miniai"
+  repo-branch: main
+  repo-url: "https://github.com/mrkumarred/miniai"
